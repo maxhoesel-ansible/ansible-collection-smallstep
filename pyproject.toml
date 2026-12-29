@@ -18,10 +18,10 @@ dev = [
 ]
 # used for linting and for running pytest
 "ansible-2.21" = [
-    "ansible-core==2.21.6",
+    "ansible-core==2.21.7",
 ]
 "ansible-2.20" = [
-    "ansible-core==2.20.11"
+    "ansible-core==2.20.12"
 ]
 
 [tool.uv]
